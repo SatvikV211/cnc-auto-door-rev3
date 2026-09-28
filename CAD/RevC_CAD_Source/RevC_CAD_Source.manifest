@@ -1,0 +1,12 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "id": "4f7082ba-e670-4ad4-9c66-2d4591d421c7",
+  "author": "Satvik V / OpenAI Codex",
+  "description": {
+    "": "Build Rev C with adjustable, lockable enclosure sliders and linked door motion. Verify setup travel, locks, door motion and saved F3D persistence."
+  },
+  "version": "3.0.0",
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

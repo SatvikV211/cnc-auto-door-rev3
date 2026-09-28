@@ -1,0 +1,220 @@
+{
+  "status": "PASS",
+  "time": "2026-09-12 21:45:50",
+  "fusion_version": "2705.1.11",
+  "configuration": {
+    "e1": 250.0,
+    "e2": 250.0,
+    "length": 1500.0,
+    "stroke": 1100.0,
+    "q": 0.0,
+    "phase1": 1.3274122871834493,
+    "phase2": -0.48676807922289456
+  },
+  "import": {
+    "named_parts": 155,
+    "solid_bodies": 245
+  },
+  "timeline_warnings": [],
+  "relationships": {
+    "rigid_groups": 6,
+    "native_joints": 5,
+    "motion_links": 2,
+    "lockable_setup_sliders": 2,
+    "unlocked_dofs": 3,
+    "operating_dofs_with_setup_locked": 1
+  },
+  "setup_samples": [
+    {
+      "middle_delta_mm": -250.0,
+      "inner_delta_mm": -250.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": []
+    },
+    {
+      "middle_delta_mm": 250.0,
+      "inner_delta_mm": -250.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": []
+    },
+    {
+      "middle_delta_mm": 250.0,
+      "inner_delta_mm": 250.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": []
+    },
+    {
+      "middle_delta_mm": -250.0,
+      "inner_delta_mm": 250.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": []
+    },
+    {
+      "middle_delta_mm": 100.0,
+      "inner_delta_mm": 150.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": []
+    },
+    {
+      "middle_delta_mm": 0.0,
+      "inner_delta_mm": 0.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": []
+    },
+    {
+      "middle_delta_mm": 0,
+      "inner_delta_mm": 150.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": [],
+      "middle_locked_while_inner_moved": true
+    }
+  ],
+  "motion_samples": [
+    {
+      "door_mm": 0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": []
+    },
+    {
+      "door_mm": 23.561944901923447,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 3.782787416639621e-09,
+      "warnings": []
+    },
+    {
+      "door_mm": 550.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 1.7053025658242404e-13,
+      "warnings": []
+    },
+    {
+      "door_mm": 1100.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 3.410605131648481e-13,
+      "warnings": []
+    },
+    {
+      "door_mm": 0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 1.7763568394002505e-14,
+      "warnings": []
+    }
+  ],
+  "f3d": "C:\\Users\\SAT\\OneDrive\\Documents\\Antropi\\output\\Final_Submission_20260908\\Fusion_builds\\20260912_214550\\Satvik_V_RevC_L1500_S1100_Adjustable.f3d",
+  "reopened_setup_samples": [
+    {
+      "middle_delta_mm": -250.0,
+      "inner_delta_mm": -250.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": []
+    },
+    {
+      "middle_delta_mm": 250.0,
+      "inner_delta_mm": -250.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": []
+    },
+    {
+      "middle_delta_mm": 250.0,
+      "inner_delta_mm": 250.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": []
+    },
+    {
+      "middle_delta_mm": -250.0,
+      "inner_delta_mm": 250.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": []
+    },
+    {
+      "middle_delta_mm": 100.0,
+      "inner_delta_mm": 150.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": []
+    },
+    {
+      "middle_delta_mm": 0.0,
+      "inner_delta_mm": 0.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": []
+    },
+    {
+      "middle_delta_mm": 0,
+      "inner_delta_mm": 150.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": [],
+      "middle_locked_while_inner_moved": true
+    }
+  ],
+  "reopened_motion_samples": [
+    {
+      "door_mm": 0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 0.0,
+      "warnings": []
+    },
+    {
+      "door_mm": 23.561944901923447,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 3.782787416639621e-09,
+      "warnings": []
+    },
+    {
+      "door_mm": 550.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 1.7053025658242404e-13,
+      "warnings": []
+    },
+    {
+      "door_mm": 1100.0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 3.410605131648481e-13,
+      "warnings": []
+    },
+    {
+      "door_mm": 0,
+      "components_checked": 155,
+      "max_matrix_error_cm_or_unitless": 1.7763568394002505e-14,
+      "warnings": []
+    }
+  ],
+  "lock_persistence": {
+    "middle_delta_mm": 100.0,
+    "inner_delta_mm": 150.0,
+    "components_checked": 155,
+    "max_matrix_error_cm_or_unitless": 0.0,
+    "warnings": [],
+    "both_locks_persisted": true,
+    "unlocked_and_returned_home": true
+  },
+  "notes": [
+    "Geometry remains imported solids; original sketch/extrude manufacturing history was not reconstructed.",
+    "Two enclosure setup sliders start unlocked. Use Drive Joints and Lock Motion; zero distance is the supplied installation pose.",
+    "Manual enclosure sliding is a setup-motion demonstration. Rack phase, host mount/shim placement and door limits do not automatically readjust. Return setup sliders to zero before the full door demonstration, or rerun the builder for a fully aligned alternative installation.",
+    "Rigid bearing representations match the source model; internal bearing rolling elements are not separately simulated.",
+    "Motion checks validate CAD kinematics, not physical machine performance."
+  ],
+  "deliverable": "Satvik_V_CNC_AutoDoor_Constrained_RevC.f3d",
+  "deliverable_sha256": "d4526b109f034f7180a2d609e8af626db4e810624928f56502c1a560a6c8e5af",
+  "source_step_sha256": "18e8d594444d4ed59fa5a6b63d4188c7f0f41cafc22de345bbc3f85e2c8197ce",
+  "tested_source_sha256": {
+    "RevC_CAD_Source.py": "69d48d96f9c8dc30b76053f395df3825c3cdbbe3db1f0f3226fe27b27faca66b",
+    "fusion_motion.py": "02cf7c7e50e0c82a0101a7a73c656840954cb829956e3c5d92b367376e0eb5f5",
+    "configuration.py": "387d65774541a1837065a32fde0f8103253a3a01d92e2621e041c79c6a962d6f"
+  }
+}

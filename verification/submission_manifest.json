@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "top_level_folders": [
+    "BOM",
+    "CAD",
+    "Design report",
+    "Manufacturing drawings",
+    "Vendor RFQ mail"
+  ],
+  "file_count": 20,
+  "cad_source": {
+    "directory": "CAD\\RevC_CAD_Source",
+    "file_count": 13,
+    "component_inputs": 155,
+    "portable_rebuild_and_final_step_comparison": "PASS",
+    "original_integration_script_sha256": "93e13afb344de14e6e5241244b8237c85c5d7288b8fb734a45b5643f573b5ee4"
+  },
+  "cad": {
+    "native_f3d_sha256": "d4526b109f034f7180a2d609e8af626db4e810624928f56502c1a560a6c8e5af",
+    "native_motion_and_reopen_test": "PASS",
+    "sha256": "18e8d594444d4ed59fa5a6b63d4188c7f0f41cafc22de345bbc3f85e2c8197ce",
+    "step_product_records": 156,
+    "verified_reopened_solids": 245,
+    "verified_named_components": 155
+  },
+  "pdfs": {
+    "design_report": {
+      "pages": 11,
+      "min_page_text_chars": 544,
+      "sha256": "f26c6add066ba63846c32f1c100b70aa5a9ad419301f5f8c560ca048a3ab201d"
+    },
+    "manufacturing_drawings": {
+      "pages": 34,
+      "min_page_text_chars": 1096,
+      "sha256": "6d1341a1ea44e99d882ef268020321a20cafcbe24946f0beef2f73b78f267d0a"
+    },
+    "rfq_draft": {
+      "pages": 2,
+      "min_page_text_chars": 1681,
+      "sha256": "7ea27f9c381f8351301db31a58eac4e169c7e2a53778941e290d9b0414dc12e7"
+    }
+  },
+  "bom": {
+    "sha256": "b5c2525488be23cf2b6cab8c860e8b2e787d9cc7798c8d4f9d2aea4231a095a4",
+    "custom_manufacturing_lines": 29,
+    "custom_pieces": 49,
+    "purchased_modified_lines": 14,
+    "known_usd_subtotal": 94.97,
+    "missing_unit_quotes": 62
+  },
+  "files": {
+    "BOM/Satvik_V_BOM_and_Engineering_RevC.xlsx": {
+      "bytes": 15591,
+      "sha256": "b5c2525488be23cf2b6cab8c860e8b2e787d9cc7798c8d4f9d2aea4231a095a4"
+    },
+    "CAD/RevC_CAD_Source/build_final_revc.py": {
+      "bytes": 7463,
+      "sha256": "fc9fedce7986f4b0c11e40a28ab0b8712d15c797f3aeebc283e16a5a148fdcae"
+    },
+    "CAD/RevC_CAD_Source/configuration.py": {
+      "bytes": 5465,
+      "sha256": "387d65774541a1837065a32fde0f8103253a3a01d92e2621e041c79c6a962d6f"
+    },
+    "CAD/RevC_CAD_Source/fusion_motion.py": {
+      "bytes": 25469,
+      "sha256": "02cf7c7e50e0c82a0101a7a73c656840954cb829956e3c5d92b367376e0eb5f5"
+    },
+    "CAD/RevC_CAD_Source/original_scripts/integrate_revc.py": {
+      "bytes": 21092,
+      "sha256": "93e13afb344de14e6e5241244b8237c85c5d7288b8fb734a45b5643f573b5ee4"
+    },
+    "CAD/RevC_CAD_Source/original_scripts/repair_drivetrain.py": {
+      "bytes": 11304,
+      "sha256": "8ceca18eab46af9557073298fd28ab9c8802ef00aec0e5b426047b77b264172b"
+    },
+    "CAD/RevC_CAD_Source/original_scripts/repair_trays.py": {
+      "bytes": 12348,
+      "sha256": "992a194f73241379eacee881bde8dd9bfa31a1611784638928ed53f675fd0569"
+    },
+    "CAD/RevC_CAD_Source/placement.py": {
+      "bytes": 1718,
+      "sha256": "f555b7c64f40f367d9526cfce21e0617b16c5fbfc412c14b0e8e7435b97e4b65"
+    },
+    "CAD/RevC_CAD_Source/README.md": {
+      "bytes": 8196,
+      "sha256": "c929999fc2238c66e032d0fd6beda2e14c6468f04a488d3308add6853e0bd551"
+    },
+    "CAD/RevC_CAD_Source/requirements.txt": {
+      "bytes": 107,
+      "sha256": "f5a4c26bf8c69da25748ed40f8d2b8447ce40ff2e8ef4dabf5c3b6b40a64ccce"
+    },
+    "CAD/RevC_CAD_Source/RevC_CAD_Source.manifest": {
+      "bytes": 399,
+      "sha256": "6a16b1aca8aee3f5bc0e85e01bee428d2ce93ddfe2cfa5ad5d3a7b0625b225af"
+    },
+    "CAD/RevC_CAD_Source/RevC_CAD_Source.py": {
+      "bytes": 4092,
+      "sha256": "69d48d96f9c8dc30b76053f395df3825c3cdbbe3db1f0f3226fe27b27faca66b"
+    },
+    "CAD/RevC_CAD_Source/RevC_geometry_inputs.zip": {
+      "bytes": 8131914,
+      "sha256": "d3edf3d766d23a313e0a864e5f8081ef5270a4539a5781b82ccfd2673fdf4128"
+    },
+    "CAD/RevC_CAD_Source/source_manifest.json": {
+      "bytes": 19137,
+      "sha256": "16031f997601dd946499d219d1ad44135597f2557938c28205af377d8c88d6f6"
+    },
+    "CAD/Satvik_V_CNC_AutoDoor_Assembly_RevC.step": {
+      "bytes": 90918465,
+      "sha256": "18e8d594444d4ed59fa5a6b63d4188c7f0f41cafc22de345bbc3f85e2c8197ce"
+    },
+    "CAD/Satvik_V_CNC_AutoDoor_Constrained_RevC.f3d": {
+      "bytes": 24844104,
+      "sha256": "d4526b109f034f7180a2d609e8af626db4e810624928f56502c1a560a6c8e5af"
+    },
+    "CAD/Satvik_V_Fusion_Motion_Verification_RevC.json": {
+      "bytes": 6710,
+      "sha256": "f12dfca9cccc25d037829aa44a0c53650fcda2b71c4d61841956cf6a0158f413"
+    },
+    "Design report/Satvik_V_Design_Report_RevC.pdf": {
+      "bytes": 2478139,
+      "sha256": "f26c6add066ba63846c32f1c100b70aa5a9ad419301f5f8c560ca048a3ab201d"
+    },
+    "Manufacturing drawings/Satvik_V_Manufacturing_Drawings_RevC.pdf": {
+      "bytes": 681207,
+      "sha256": "6d1341a1ea44e99d882ef268020321a20cafcbe24946f0beef2f73b78f267d0a"
+    },
+    "Vendor RFQ mail/Satvik_V_Vendor_RFQ_Email_Draft_RevC.pdf": {
+      "bytes": 6712,
+      "sha256": "7ea27f9c381f8351301db31a58eac4e169c7e2a53778941e290d9b0414dc12e7"
+    }
+  },
+  "provenance_note": "Historical submission verification. Absolute workspace paths and the unrelated submission ZIP reference were removed for this repository. Original deliverable hashes are unchanged. This is not a new physical or CAD test."
+}
